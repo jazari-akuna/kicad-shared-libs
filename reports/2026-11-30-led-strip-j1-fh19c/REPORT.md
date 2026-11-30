@@ -34,7 +34,7 @@ All figures come from the Hirose FH19C catalogue (datasheet above):
 ![iso](3d_iso_FPC-SMD_10P-P0.50_Hirose-FH19C-10S-0.5SH.png)
 
 The model is drawn from the p.3 drawing, origin at the footprint origin, z up from the board:
-- **Insulator:** with the FPC slot (C 5.57, 2.15 deep at the mouth).
+- **Insulator:** with the FPC slot (C 5.57, 2.15 deep at the mouth, 0.20–0.50 above the board for the 0.2 FPC on the bottom contacts).
 - **Closed actuator:** with its 0.5 lip.
 - **Contacts:** 10 contact tails (0.2 × 0.55 × 0.15).
 - **Fittings:** 2 metal fittings.
