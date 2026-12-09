@@ -1,0 +1,240 @@
+(footprint "CP_Radial_D10.0mm_P5.00mm_THT-FlushCut"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Radial polarised capacitor D10 x L15 (JIERR PA series 10X10-21 row: D10.5 max, L+1 max, F 5.0, d 0.6), upright, seated on the board, leads through plated holes 0.9 on 5.0 pitch, pads D1.8. Pad 1 = + (rounded-square pad). Use where less than about 1.5 mm is free behind the board: leads are FLUSH-CUT to 0.5 mm max above the solder-side face after soldering. Courtyard/fab sized for D10.5 max; model is the nominal part D10.0 x L15.0 with 0.5 lead stubs below a 1.0 board.")
+	(tags "CP radial upright THT plated hole flush cut D10 P5.00 polymer PA35V1000M10X15")
+	(property "Reference" "REF**"
+		(at 0 -6.6 0)
+		(layer "F.SilkS")
+		(uuid "f5bda56a-0398-428f-a75c-eec312832296")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "CP_Radial_D10.0mm_P5.00mm_THT-FlushCut"
+		(at 0 6.6 0)
+		(layer "F.Fab")
+		(uuid "24c5fa99-8bd3-427e-93c3-cf6e506729bf")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f17f8839-c041-4027-a37c-8cebe7ad09a2")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "2184602f-96fb-40fd-ab71-1b19a3a5da07")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_circle
+		(center 0 0)
+		(end 5 0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "3eadd805-7e64-47cc-8ae9-6f316e3e45b8")
+	)
+	(fp_circle
+		(center 0 0)
+		(end 5.25 0)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "e7dfd7b3-7562-4297-bdc5-d1fa7128829b")
+	)
+	(fp_line
+		(start -3.25 -2.6)
+		(end -2.25 -2.6)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "29aa3afc-13a6-4117-8c7b-61f22dd64aea")
+	)
+	(fp_line
+		(start -2.75 -3.1)
+		(end -2.75 -2.1)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "05b1832e-5037-4a10-9fee-17dd4b2dcdc2")
+	)
+	(fp_line
+		(start 3.6 -3.46987)
+		(end 3.6 -1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "57acf20d-1ec3-4b9c-81e9-88a42659b64c")
+	)
+	(fp_line
+		(start 3.6 1)
+		(end 3.6 3.46987)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "afd3f79c-6851-41da-93c3-2a20b61cf312")
+	)
+	(fp_line
+		(start 3.9 -3.1289)
+		(end 3.9 -1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "299f7e87-2eb5-4cde-98aa-1609ad9b6f12")
+	)
+	(fp_line
+		(start 3.9 1)
+		(end 3.9 3.1289)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "2d3c9fcc-9df8-4937-83ec-80b42fe3ce02")
+	)
+	(fp_line
+		(start 4.2 -2.71293)
+		(end 4.2 -1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "232b4c1e-0ff6-4602-affa-f38efac08c0a")
+	)
+	(fp_line
+		(start 4.2 1)
+		(end 4.2 2.71293)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "69d58c53-b730-4566-8771-167bec55e5cb")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "53ab59f3-6e88-476f-b8e1-d4d43d324e17")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_circle
+		(center 0 0)
+		(end 5.37 0)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "be3d5ee0-687d-42e0-ac8f-47d0a9a29802")
+	)
+	(fp_line
+		(start -5.5 -4.6)
+		(end -4.5 -4.6)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "519ca3c1-900d-4775-9a49-7ec1459cd324")
+	)
+	(fp_line
+		(start -5 -5.1)
+		(end -5 -4.1)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "2486369b-389b-4927-85d3-87b8ce607c26")
+	)
+	(fp_circle
+		(center 0 0)
+		(end 5.5 0)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "3966feba-f9d1-4316-bc48-58894c0c81eb")
+	)
+	(pad "1" thru_hole roundrect
+		(at -2.5 0)
+		(size 1.8 1.8)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.3)
+		(uuid "583382dc-b384-43ef-9dc6-0bc8ce76ec68")
+	)
+	(pad "2" thru_hole circle
+		(at 2.5 0)
+		(size 1.8 1.8)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "6fcdef75-6454-4093-b8a4-5c72c18e7ab0")
+	)
+	(embedded_fonts no)
+	(model "${KSL_ROOT}/Capacitor_KSL/Capacitor_KSL.3dshapes/CP_Radial_D10.0mm_P5.00mm_THT-FlushCut.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

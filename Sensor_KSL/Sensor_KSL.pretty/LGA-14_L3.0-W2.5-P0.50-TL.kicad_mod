@@ -19,6 +19,8 @@
   (fp_line (start -1.576327 -1.326213) (end -1.576327 -1.080493) (layer F.SilkS) (width 0.1524))
   (fp_line (start -0.830632 1.326213) (end -1.576327 1.326213) (layer F.SilkS) (width 0.1524))
   (fp_line (start -1.576327 1.326213) (end -1.576327 1.080493) (layer F.SilkS) (width 0.1524))
+  (fp_rect (start -1.85 -1.6) (end 1.85 1.6) (stroke (width 0.05) (type solid)) (fill no) (layer "F.CrtYd") (uuid "9889b756-8000-48cc-bffc-8da0e00ac43d"))
+  (fp_rect (start -1.5 -1.25) (end 1.5 1.25) (stroke (width 0.1) (type solid)) (fill no) (layer "F.Fab") (uuid "3f902206-68b5-4541-9b2a-9dd73b925350"))
   (pad 1 smd rect (at -1.262002 -0.750064) (size 0.675006 0.28001) (layers F.Cu F.Mask F.Paste))
   (pad 2 smd rect (at -1.262002 -0.249936) (size 0.675006 0.28001) (layers F.Cu F.Mask F.Paste))
   (pad 3 smd rect (at -1.262002 0.249936) (size 0.675006 0.28001) (layers F.Cu F.Mask F.Paste))
