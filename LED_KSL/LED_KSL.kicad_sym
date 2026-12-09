@@ -570,7 +570,7 @@
     (property "Value" "SK6805SIDE-FRGBW-BW-P6" (id 1) (at 0 -2.54 0)
       (effects (font (size 1.27 1.27)))
     )
-    (property "Footprint" "C7423108:LED-SMD_L4.8-W1.6_SK6805SIDE-FRGBW-BW-P6" (id 2) (at 0 -10.16 0)
+    (property "Footprint" "LED_KSL:LED-SMD_L4.8-W1.6_SK6805SIDE-FRGBW-BW-P6" (id 2) (at 0 -10.16 0)
       (effects (font (size 1.27 1.27) italic) hide)
     )
     (property "Datasheet" "${KSL_ROOT}/datasheets/SK6805SIDE-FRGBW-BW-P6.pdf" (id 3) (at -2.286 0.127 0)
