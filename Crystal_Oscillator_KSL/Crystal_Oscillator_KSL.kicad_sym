@@ -1682,4 +1682,117 @@
 		(embedded_fonts no)
 	(property "LCSC" "C99010" (at 0 0 0) (effects(font(size 1.27 1.27))(hide yes)))
 )
+	(symbol "X322512MSB4SI" (pin_names hide) (exclude_from_sim no) (in_bom yes) (on_board yes) (property "Reference" "Y?" (at 0 7.62 0) (effects (font (size 1.27 1.27)))) (property "Value" "X322512MSB4SI" (at 0 -7.62 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "Crystal_Oscillator_KSL:CRYSTAL-SMD_4P-L3.2-W2.5-BL" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "${KSL_ROOT}/datasheets/X322512MSB4SI.pdf" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "12MHz crystal, 20pF load, +/-10ppm, +/-20ppm stability, ESR 80R max, SMD3225 4-pad (1,3 crystal; 2,4 GND), YXC YSX321SL" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "LCSC" "C9002" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "ki_keywords" "C9002" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Manufacturer" "YXC" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "MPN" "X322512MSB4SI" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes))) (symbol "X322512MSB4SI_1_1" 
+      (pin passive line
+        (at 7.62 2.54 180)
+        (length 2.54)
+        (name "OSC2" (effects (font (size 1 1))))
+        (number "3" (effects (font (size 1 1))))
+      )
+      (pin passive line
+        (at -7.62 -2.54 0)
+        (length 2.54)
+        (name "OSC1" (effects (font (size 1 1))))
+        (number "1" (effects (font (size 1 1))))
+      )
+      (rectangle
+        (start -5.08001016002032 5.08001016002032)
+        (end 5.08001016002032 -5.08001016002032)
+        (stroke (width 0) (type default) (color 0 0 0 0))
+        (fill (type background))
+      )
+      (pin passive line
+        (at 7.62 -2.54 180)
+        (length 2.54)
+        (name "GND" (effects (font (size 1 1))))
+        (number "2" (effects (font (size 1 1))))
+      )
+      (pin passive line
+        (at -7.62 2.54 0)
+        (length 2.54)
+        (name "GND" (effects (font (size 1 1))))
+        (number "4" (effects (font (size 1 1))))
+      )
+      (polyline
+        (pts
+          (xy 0.762001524003048 1.7780035560071121)
+          (xy 0.762001524003048 -1.7780035560071121)
+          (xy -0.762001524003048 -1.7780035560071121)
+          (xy -0.762001524003048 1.7780035560071121)
+          (xy 0.762001524003048 1.7780035560071121)
+        )
+        (stroke (width 0) (type default) (color 0 0 0 0))
+        (fill (type none))
+      )
+      (polyline
+        (pts
+          (xy -1.27000254000508 -1.7780035560071121)
+          (xy -1.27000254000508 1.7780035560071121)
+        )
+        (stroke (width 0) (type default) (color 0 0 0 0))
+        (fill (type none))
+      )
+      (polyline
+        (pts
+          (xy 1.27000254000508 -1.7780035560071121)
+          (xy 1.27000254000508 1.7780035560071121)
+        )
+        (stroke (width 0) (type default) (color 0 0 0 0))
+        (fill (type none))
+      )
+      (polyline
+        (pts
+          (xy -5.08001016002032 -2.54000508001016)
+          (xy -2.54000508001016 -2.54000508001016)
+          (xy -2.54000508001016 -0.0)
+          (xy -1.524003048006096 -0.0)
+        )
+        (stroke (width 0) (type default) (color 0 0 0 0))
+        (fill (type none))
+      )
+      (polyline
+        (pts
+          (xy 5.08001016002032 2.54000508001016)
+          (xy 2.54000508001016 2.54000508001016)
+          (xy 2.54000508001016 -0.0)
+          (xy 1.524003048006096 -0.0)
+        )
+        (stroke (width 0) (type default) (color 0 0 0 0))
+        (fill (type none))
+      )
+      (polyline
+        (pts
+          (xy -0.762001524003048 -1.7780035560071121)
+          (xy -0.762001524003048 1.7780035560071121)
+          (xy 0.762001524003048 1.7780035560071121)
+          (xy 0.762001524003048 -1.7780035560071121)
+        )
+        (stroke (width 0) (type default) (color 0 0 0 0))
+        (fill (type none))
+      )
+      (polyline
+        (pts
+          (xy 1.27000254000508 -1.0160020320040641)
+          (xy 1.27000254000508 1.0160020320040641)
+        )
+        (stroke (width 0) (type default) (color 0 0 0 0))
+        (fill (type none))
+      )
+      (polyline
+        (pts
+          (xy 0.762001524003048 -1.7780035560071121)
+          (xy -0.762001524003048 -1.7780035560071121)
+        )
+        (stroke (width 0) (type default) (color 0 0 0 0))
+        (fill (type none))
+      )
+      (polyline
+        (pts
+          (xy -1.27000254000508 -1.0160020320040641)
+          (xy -1.27000254000508 1.0160020320040641)
+        )
+        (stroke (width 0) (type default) (color 0 0 0 0))
+        (fill (type none))
+      )
+    ) (embedded_fonts no))
 )
