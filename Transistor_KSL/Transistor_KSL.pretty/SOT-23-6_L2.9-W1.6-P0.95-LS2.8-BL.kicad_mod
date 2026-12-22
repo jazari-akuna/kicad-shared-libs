@@ -102,7 +102,7 @@
 			(type solid)
 		)
 		(fill yes)
-		(layer "F.SilkS")
+		(layer "F.Fab")
 		(uuid "35af9f37-cc1c-46d7-b308-534b51da3fe1")
 	)
 	(fp_poly
@@ -114,7 +114,7 @@
 			(type solid)
 		)
 		(fill yes)
-		(layer "F.SilkS")
+		(layer "F.Fab")
 		(uuid "b8720f95-1f78-4832-8338-50980182db2f")
 	)
 	(fp_poly
@@ -126,7 +126,7 @@
 			(type solid)
 		)
 		(fill yes)
-		(layer "F.SilkS")
+		(layer "F.Fab")
 		(uuid "a928d3d7-4fa4-4c38-acc6-56af420d3f0c")
 	)
 	(fp_poly
@@ -138,7 +138,7 @@
 			(type solid)
 		)
 		(fill yes)
-		(layer "F.SilkS")
+		(layer "F.Fab")
 		(uuid "c697cf00-a150-48c0-8178-248abbf3248f")
 	)
 	(fp_poly
@@ -150,7 +150,7 @@
 			(type solid)
 		)
 		(fill yes)
-		(layer "F.SilkS")
+		(layer "F.Fab")
 		(uuid "19203fdf-7a28-4ec9-80b9-59a9ece072af")
 	)
 	(fp_poly
@@ -162,7 +162,7 @@
 			(type solid)
 		)
 		(fill yes)
-		(layer "F.SilkS")
+		(layer "F.Fab")
 		(uuid "3f3467e5-f9b0-4b16-804f-0f70d47641ff")
 	)
 	(fp_poly
@@ -174,7 +174,7 @@
 			(type solid)
 		)
 		(fill yes)
-		(layer "F.SilkS")
+		(layer "F.Fab")
 		(uuid "dc1dc5cd-3d1c-4a19-a49f-89637df95b34")
 	)
 	(fp_poly
@@ -186,7 +186,7 @@
 			(type solid)
 		)
 		(fill yes)
-		(layer "F.SilkS")
+		(layer "F.Fab")
 		(uuid "59c8de76-c798-4fec-9797-6c6d3c2dc7f1")
 	)
 	(fp_poly
@@ -198,7 +198,7 @@
 			(type solid)
 		)
 		(fill yes)
-		(layer "F.SilkS")
+		(layer "F.Fab")
 		(uuid "0072855c-9e00-4830-82c9-615d6a72e62f")
 	)
 	(fp_poly
@@ -210,7 +210,7 @@
 			(type solid)
 		)
 		(fill yes)
-		(layer "F.SilkS")
+		(layer "F.Fab")
 		(uuid "d62bde1a-ac68-4e61-8215-50029491d5a4")
 	)
 	(fp_poly
@@ -222,7 +222,7 @@
 			(type solid)
 		)
 		(fill yes)
-		(layer "F.SilkS")
+		(layer "F.Fab")
 		(uuid "88d9fe17-8921-4bc7-9581-37d5a3f68fca")
 	)
 	(fp_poly
@@ -234,7 +234,7 @@
 			(type solid)
 		)
 		(fill yes)
-		(layer "F.SilkS")
+		(layer "F.Fab")
 		(uuid "0af85ff0-c3d1-4c85-b0fb-369757ff90f6")
 	)
 	(fp_poly
@@ -246,7 +246,7 @@
 			(type solid)
 		)
 		(fill yes)
-		(layer "F.SilkS")
+		(layer "F.Fab")
 		(uuid "c8856dd7-c758-4595-9052-b181f251d551")
 	)
 	(fp_circle

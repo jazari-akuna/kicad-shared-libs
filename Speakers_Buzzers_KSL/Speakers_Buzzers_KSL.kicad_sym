@@ -153,4 +153,60 @@
       )
     )
   )
+	(symbol "MLT-8530"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "BUZ?"
+			(at 0 7.62 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "MLT-8530"
+			(at 0 -7.62 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Speakers_Buzzers_KSL:BUZ-SMD_4P-L8.5-W8.5-P8.50-BR"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" "${KSL_ROOT}/datasheets/MLT-8530.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Description" "Huaneng MLT-8530 SMD magnetic buzzer 8.5x8.5x3 mm, externally driven, 3.6 Vo-p rated (2.5-4.5), 2700 Hz, 16 ohm coil, 80 dB at 10 cm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC" "C94599"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "ki_keywords" "C94599 buzzer magnetic MLT-8530"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "ki_fp_filters" "BUZ-SMD*8.5*"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(symbol "MLT-8530_0_1"
+			(rectangle (start -2.54 2.54) (end 0 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+			(polyline (pts (xy 0 2.54) (xy 2.54 5.08) (xy 2.54 -5.08) (xy 0 -2.54)) (stroke (width 0.254) (type default)) (fill (type none)))
+		)
+		(symbol "MLT-8530_1_1"
+			(pin passive line
+				(at -5.08 1.27 0)
+				(length 2.54)
+				(name "+" (effects (font (size 1.27 1.27))))
+				(number "1" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line
+				(at -5.08 -1.27 0)
+				(length 2.54)
+				(name "-" (effects (font (size 1.27 1.27))))
+				(number "2" (effects (font (size 1.27 1.27))))
+			)
+		)
+		(embedded_fonts no)
+	)
 )

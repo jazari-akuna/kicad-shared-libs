@@ -2810,4 +2810,61 @@
 (property "Manufacturer" "Infineon" (at 0 0 0)(effects(font(size 1.27 1.27))(hide yes)))
 (property "Description" "BGS12P2L6 exact SPDT; VDD1.65-3.4V, controlHIGH1.0V toVDD, LOW<=0.45V; CTRL0 connectsRFin-RF1, CTRL1 connectsRFin-RF2. RFports require zeroDC. Source Rev2.1, TSLP-6-4 height0.31+0.01/-0.02mm. Source land .25square, .4pitch. Generated nominal model." (at 0 0 0)(effects(font(size 1.27 1.27))(hide yes)))
 )
+	(symbol "RFANT3216120A5T"
+		(pin_names (hide yes))
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "AE?"
+			(at 0 7.62 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "RFANT3216120A5T"
+			(at 0 10.16 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "RF_Wireless_KSL:ANT-SMD_RFANT3216120A5T_L3.2-W1.6"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" "${KSL_ROOT}/datasheets/RFANT3216120A5T.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Description" "Walsin 2.4 GHz LTCC chip antenna 3.2x1.6x1.2 mm, 2 dBi typ, needs 6x6 mm ground-free area and series match (6.8 nH on Walsin board); pin 2 is a mounting terminal, not connected"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC" "C127629"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "ki_keywords" "C127629 antenna chip 2.4GHz ceramic Walsin RFANT3216120A5T"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "ki_fp_filters" "ANT-SMD*RFANT3216120A5T*"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(symbol "RFANT3216120A5T_0_1"
+			(polyline (pts (xy 0 -2.54) (xy 0 5.08)) (stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy -2.54 5.08) (xy 0 2.54) (xy 2.54 5.08) (xy -2.54 5.08)) (stroke (width 0.254) (type default)) (fill (type none)))
+		)
+		(symbol "RFANT3216120A5T_1_1"
+			(pin passive line
+				(at 0 -5.08 90)
+				(length 2.54)
+				(name "FEED" (effects (font (size 1.27 1.27))))
+				(number "1" (effects (font (size 1.27 1.27))))
+			)
+			(pin no_connect line
+				(at 2.54 -5.08 90)
+				(length 2.54)
+				(name "NC" (effects (font (size 1.27 1.27))))
+				(number "2" (effects (font (size 1.27 1.27))))
+			)
+		)
+		(embedded_fonts no)
+	)
 )

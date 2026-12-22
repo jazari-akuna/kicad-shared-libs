@@ -1,0 +1,213 @@
+(footprint "CONN-SMD_P2.00_B2B-PH-SM4-TB-LF-SN"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "JST PH B2B-PH-SM4-TB(LF)(SN), 2-pin 2.00 mm SMT top-entry shrouded header with two solder tabs. Tab pads 1.6x3.0 mm, inner edge 1.6 mm from end contact per JST ePH catalog PCB layout; contact pads from JLC/EasyEDA")
+	(tags "JST PH B2B-PH-SM4-TB C160352")
+	(property "Reference" "REF**"
+		(at 0 -5.4 0)
+		(layer "F.SilkS")
+		(uuid "dee96a8d-dc0f-4a41-a833-9bbd5150828b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "CONN-SMD_P2.00_B2B-PH-SM4-TB-LF-SN"
+		(at 0 4.6 0)
+		(layer "F.Fab")
+		(uuid "6ff4f268-d150-495b-b641-9de8b3c2ca28")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c2c7db14-b2a9-45e5-9fbb-dba31ac9a0db")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "fe3d2d19-84cd-48e7-a88a-238dff4817bb")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -4 -1.356947)
+		(end -4 -0.7746)
+		(stroke
+			(width 0.254001)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "b0ba372d-62b9-430b-b57a-28e455c4eab5")
+	)
+	(fp_line
+		(start -4 -1.356947)
+		(end -2 -1.356947)
+		(stroke
+			(width 0.254001)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "87d65584-97e9-4bf4-a3f4-d486d36b05f6")
+	)
+	(fp_line
+		(start -4 3.087681)
+		(end -4 4.043028)
+		(stroke
+			(width 0.254001)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "7773a844-dd82-48a3-9e07-5b895fd969aa")
+	)
+	(fp_line
+		(start 2 -1.356947)
+		(end 4 -1.356947)
+		(stroke
+			(width 0.254001)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "591f66f6-a78f-49d9-a935-2ae700116051")
+	)
+	(fp_line
+		(start 4 -1.356947)
+		(end 4 -0.7746)
+		(stroke
+			(width 0.254001)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "8b44ed74-31cc-4eb5-90a6-5ef8d5bbdc24")
+	)
+	(fp_line
+		(start 4 3.087681)
+		(end 4 4.043028)
+		(stroke
+			(width 0.254001)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "b77bc69f-276f-43f1-b1c1-81f372b22169")
+	)
+	(fp_line
+		(start 4 4.043028)
+		(end -4 4.043028)
+		(stroke
+			(width 0.254001)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "4db41e54-c8dc-4d2a-92b5-4835b6dd1713")
+	)
+	(fp_rect
+		(start -4.5 -4.45)
+		(end 4.5 3.95)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "8ce427b3-0887-4d5b-ada3-362806a4ad19")
+	)
+	(fp_line
+		(start 0.5 -1.344)
+		(end 1 -0.644)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "073fc04b-0993-44a9-9deb-8254c1e337b5")
+	)
+	(fp_line
+		(start 1 -0.644)
+		(end 1.5 -1.344)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "e32d51ba-890a-4e5e-8edc-7c20543c96da")
+	)
+	(fp_rect
+		(start -3.975 -1.344)
+		(end 3.975 3.655999)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "3843fab4-0c6a-4a03-8fe9-860c8d452d65")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 1.34304 0)
+		(layer "F.Fab")
+		(uuid "f2a92957-910b-4f30-8fe2-c601957effb7")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at 1 -1.156464)
+		(size 1 6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "d3c40826-4861-4b89-b57f-a416af45f6ab")
+	)
+	(pad "2" smd rect
+		(at -1 -1.156464)
+		(size 1 6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "10511336-dd5a-40bc-b321-d40fa104a1be")
+	)
+	(pad "3" smd rect
+		(at -3.4 1.156464)
+		(size 1.6 3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "ea8504fd-1162-4761-9e87-048eebdf6209")
+	)
+	(pad "4" smd rect
+		(at 3.4 1.156464)
+		(size 1.6 3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "bc2262a6-012a-4fd3-94cb-cd34e2ea7188")
+	)
+	(embedded_fonts no)
+	(model "${KSL_ROOT}/Connector_KSL/Connector_KSL.3dshapes/CONN-SMD_P2.00_B2B-PH-SM4-TB-LF-SN.step"
+		(offset
+			(xyz 0 -1.406 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

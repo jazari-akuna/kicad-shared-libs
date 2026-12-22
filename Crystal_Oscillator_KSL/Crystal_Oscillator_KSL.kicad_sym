@@ -416,8 +416,7 @@
 		)
 		(embedded_fonts no)
 	)
-
-    (symbol "X322524MOB4SI" (pin_names hide)  (in_bom yes) (on_board yes)
+	(symbol "X322524MOB4SI" (pin_names hide)  (in_bom yes) (on_board yes)
       (property "Reference" "Y?" (id 0) (at 0 1.27 0)
         (effects (font (size 1.27 1.27)))
       )
@@ -857,7 +856,7 @@
 		)
 		(embedded_fonts no)
 	)
-  (symbol "FC-135R_32.7680KA-A3" (pin_names hide) (in_bom yes) (on_board yes)
+	(symbol "FC-135R_32.7680KA-A3" (pin_names hide) (in_bom yes) (on_board yes)
     (property "Reference" "Y?" (id 0) (at 0 2.54 0)
       (effects (font (size 1.27 1.27)))
     )
@@ -920,8 +919,7 @@
       )
     )
   )
-
-(symbol "ECS-320-8-37B-CKY-TR"
+	(symbol "ECS-320-8-37B-CKY-TR"
 		(pin_names
 			(offset 1.016)
 			(hide yes)
@@ -1205,8 +1203,7 @@
 		(embedded_fonts no)
 	(property "LCSC" "C2636238" (at 0 0 0) (effects(font(size 1.27 1.27))(hide yes)))
 )
-
-(symbol "ECS-384-CDX-2482"
+	(symbol "ECS-384-CDX-2482"
 		(pin_names
 			(offset 1.016)
 			(hide yes)
@@ -1491,8 +1488,7 @@
 	(property "Manufacturer" "ECS Inc. International" (at 0 0 0) (effects(font(size 1.27 1.27))(hide yes)))
 	(property "LCSC" "" (at 0 0 0) (effects(font(size 1.27 1.27))(hide yes)))
 )
-
-(symbol "Q13FC13500003"
+	(symbol "Q13FC13500003"
 		(pin_numbers
 			(hide yes)
 		)
@@ -1795,4 +1791,37 @@
         (fill (type none))
       )
     ) (embedded_fonts no))
+	(symbol "X322532MOB4SI"
+		(pin_numbers (hide yes))
+		(pin_names (offset 0) (hide yes))
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "Y?" (at 0 8.255 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Value" "X322532MOB4SI" (at 0 -8.255 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "Crystal_Oscillator_KSL:CRYSTAL-SMD_4P-L3.2-W2.5-BL" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "${KSL_ROOT}/datasheets/X322532MOB4SI.pdf" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "32MHz crystal, 12pF load, +/-10ppm, SMD3225-4P, YXC; pins 1/3 crystal, 2/4 case GND; 3.2x2.5x0.7mm. Datasheet is the YSX321SL family sheet (load/tolerance by order code)." (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "YXC" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C9009" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_keywords" "C9009 X322532MOB4SI crystal 32MHz 3225" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "ki_fp_filters" "CRYSTAL-SMD_4P-L3.2-W2.5* Crystal*3225*" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "X322532MOB4SI_0_1"
+			(rectangle (start -0.762 -1.778) (end 0.762 1.778) (stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy -1.27 -1.778) (xy -1.27 1.778)) (stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy 1.27 -1.778) (xy 1.27 1.778)) (stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy -2.54 0) (xy -1.27 0)) (stroke (width 0) (type default)) (fill (type none)))
+			(polyline (pts (xy 2.54 0) (xy 1.27 0)) (stroke (width 0) (type default)) (fill (type none)))
+			(rectangle (start -2.54 3.556) (end 2.54 -3.556) (stroke (width 0) (type dash)) (fill (type none)))
+		)
+		(symbol "X322532MOB4SI_1_1"
+			(pin passive line (at -5.08 0 0) (length 2.54) (name "OSC1" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 5.08 0 180) (length 2.54) (name "OSC2" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 0 -6.35 90) (length 2.794) (name "GND" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 0 6.35 270) (length 2.794) (name "GND" (effects (font (size 1.27 1.27)))) (number "4" (effects (font (size 1.27 1.27)))))
+		)
+		(embedded_fonts no)
+	)
 )

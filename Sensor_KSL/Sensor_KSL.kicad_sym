@@ -522,7 +522,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(property "Reference" "0603 PHOTOTRANSISTORQ?"
+		(property "Reference" "Q?"
 			(at 0 1.27 0)
 			(effects
 				(font
@@ -558,7 +558,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Phototransistor"
+		(property "Description" "Chau Light 0603 NPN phototransistor, 940nm, VCEO 30V; pin 1 = emitter, pin 2 = collector (green-marked end)"
 			(at 0 0 0)
 			(effects
 				(font
@@ -727,7 +727,7 @@
 						)
 					)
 				)
-				(number "1"
+				(number "2"
 					(effects
 						(font
 							(size 1 1)
@@ -745,7 +745,7 @@
 						)
 					)
 				)
-				(number "2"
+				(number "1"
 					(effects
 						(font
 							(size 1 1)
@@ -756,8 +756,7 @@
 		)
 		(embedded_fonts no)
 	)
-
-  (symbol "BMI270"   (in_bom yes) (on_board yes)
+	(symbol "BMI270"   (in_bom yes) (on_board yes)
     (property "Reference" "U?" (id 0) (at 0 1.27 0)
       (effects (font (size 1.27 1.27)))
     )
@@ -879,7 +878,7 @@
       )
     )
   )
-  (symbol "OPT3004DTSR"   (in_bom yes) (on_board yes)
+	(symbol "OPT3004DTSR"   (in_bom yes) (on_board yes)
     (property "Reference" "U?" (id 0) (at 0 1.27 0)
       (effects (font (size 1.27 1.27)))
     )
@@ -965,7 +964,7 @@
       )
     )
   )
-  (symbol "VCNL4040M3OE"   (in_bom yes) (on_board yes)
+	(symbol "VCNL4040M3OE"   (in_bom yes) (on_board yes)
     (property "Reference" "U?" (id 0) (at 0 8.89 0)
       (effects (font (size 1.27 1.27)))
     )
@@ -1051,7 +1050,7 @@
       )
     )
   )
-  (symbol "OPT3001DNPR"
+	(symbol "OPT3001DNPR"
     (exclude_from_sim no)
     (in_bom yes)
     (on_board yes)
@@ -1088,7 +1087,7 @@
         (name "SDA" (effects (font (size 1 1)))) (number "6" (effects (font (size 1 1)))))
     )
   )
-  (symbol "VCNL36828P"
+	(symbol "VCNL36828P"
     (exclude_from_sim no)
     (in_bom yes)
     (on_board yes)
@@ -1123,8 +1122,7 @@
         (name "SDA" (effects (font (size 1 1)))) (number "6" (effects (font (size 1 1)))))
     )
   )
-
-(symbol "TEMD7100X01"
+	(symbol "TEMD7100X01"
 		(pin_numbers
 			(hide yes)
 		)
@@ -1667,4 +1665,126 @@
 		)
 		(embedded_fonts no)
 	)
+	(symbol "LSM6DS3TR-C"   (in_bom yes) (on_board yes)
+      (property "Reference" "U?" (id 0) (at 0 1.27 0)
+        (effects (font (size 1.27 1.27)))
+      )
+      (property "Value" "LSM6DS3TR-C" (id 1) (at 0 -2.54 0)
+        (effects (font (size 1.27 1.27)))
+      )
+      (property "Footprint" "Sensor_KSL:LGA-14_L3.0-W2.5-P0.50-TL" (id 2) (at 0 -10.16 0)
+        (effects (font (size 1.27 1.27) italic) hide)
+      )
+      (property "Datasheet" "${KSL_ROOT}/datasheets/LSM6DS3TR-C.pdf" (id 3) (at -2.286 0.127 0)
+        (effects (font (size 1.27 1.27)) (justify left) hide)
+      )
+      (property "ki_keywords" "C967633 IMU accelerometer gyroscope 6-axis ST" (id 4) (at 0 0 0)
+        (effects (font (size 1.27 1.27)) hide)
+      )
+      (property "LCSC" "C967633" (id 5) (at 0 0 0)
+        (effects (font (size 1.27 1.27)) hide)
+      )
+      
+      (property "Description" "ST iNEMO 6-axis IMU, 3D accelerometer (+-2/4/8/16g) and 3D gyroscope, I2C/SPI, 1.71-3.6V, LGA-14 2.5x3x0.86mm" (id 9) (at 0 0 0)
+        (effects (font (size 1.27 1.27)) hide)
+      )
+      (symbol "LSM6DS3TR-C_0_1"
+        (rectangle
+          (start -11.430022860045721 10.16002032004064)
+          (end 11.430022860045721 -10.16002032004064)
+          (stroke (width 0) (type default) (color 0 0 0 0))
+          (fill (type background))
+        )
+        (circle
+          (center -10.16002032004064 8.89001778003556)
+          (radius 0.381000762001524)
+          (stroke (width 0) (type default) (color 0 0 0 0))
+          (fill (type background))
+        )
+        (pin unspecified line
+          (at -13.97 7.62 0)
+          (length 2.54)
+          (name "SDO/SA0" (effects (font (size 1 1))))
+          (number "1" (effects (font (size 1 1))))
+        )
+        (pin unspecified line
+          (at -13.97 5.08 0)
+          (length 2.54)
+          (name "SDx" (effects (font (size 1 1))))
+          (number "2" (effects (font (size 1 1))))
+        )
+        (pin unspecified line
+          (at -13.97 2.54 0)
+          (length 2.54)
+          (name "SCx" (effects (font (size 1 1))))
+          (number "3" (effects (font (size 1 1))))
+        )
+        (pin unspecified line
+          (at -13.97 -0.0 0)
+          (length 2.54)
+          (name "INT1" (effects (font (size 1 1))))
+          (number "4" (effects (font (size 1 1))))
+        )
+        (pin unspecified line
+          (at -13.97 -2.54 0)
+          (length 2.54)
+          (name "VDDIO" (effects (font (size 1 1))))
+          (number "5" (effects (font (size 1 1))))
+        )
+        (pin unspecified line
+          (at -13.97 -5.08 0)
+          (length 2.54)
+          (name "GND" (effects (font (size 1 1))))
+          (number "6" (effects (font (size 1 1))))
+        )
+        (pin unspecified line
+          (at -13.97 -7.62 0)
+          (length 2.54)
+          (name "GND" (effects (font (size 1 1))))
+          (number "7" (effects (font (size 1 1))))
+        )
+        (pin unspecified line
+          (at 13.97 -7.62 180)
+          (length 2.54)
+          (name "VDD" (effects (font (size 1 1))))
+          (number "8" (effects (font (size 1 1))))
+        )
+        (pin unspecified line
+          (at 13.97 -5.08 180)
+          (length 2.54)
+          (name "INT2" (effects (font (size 1 1))))
+          (number "9" (effects (font (size 1 1))))
+        )
+        (pin unspecified line
+          (at 13.97 -2.54 180)
+          (length 2.54)
+          (name "NC" (effects (font (size 1 1))))
+          (number "10" (effects (font (size 1 1))))
+        )
+        (pin unspecified line
+          (at 13.97 -0.0 180)
+          (length 2.54)
+          (name "NC" (effects (font (size 1 1))))
+          (number "11" (effects (font (size 1 1))))
+        )
+        (pin unspecified line
+          (at 13.97 2.54 180)
+          (length 2.54)
+          (name "CS" (effects (font (size 1 1))))
+          (number "12" (effects (font (size 1 1))))
+        )
+        (pin unspecified line
+          (at 13.97 5.08 180)
+          (length 2.54)
+          (name "SCL" (effects (font (size 1 1))))
+          (number "13" (effects (font (size 1 1))))
+        )
+        (pin unspecified line
+          (at 13.97 7.62 180)
+          (length 2.54)
+          (name "SDA" (effects (font (size 1 1))))
+          (number "14" (effects (font (size 1 1))))
+        )
+      )
+    )
 )

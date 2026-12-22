@@ -1051,7 +1051,7 @@
 				)
 			)
 		)
-		(property "Value" "TF8205"
+		(property "Value" "8205A_C3015230"
 			(at 0 -2.54 0)
 			(effects
 				(font
@@ -1069,7 +1069,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "${KSL_ROOT}/datasheets/TF8205.pdf"
+		(property "Datasheet" "${KSL_ROOT}/datasheets/8205A_C3015230.pdf"
 			(at -2.286 0.127 0)
 			(effects
 				(font
@@ -1079,7 +1079,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "8205A Back‑to‑back N-FETs, 5A, cheap, extended"
+		(property "Description" "YONGYUTAI 8205A dual N-MOSFET, common drain, 20V 5A, RDS(on) 22mR@4.5V / 30mR@2.5V, SOT-23-6; 1=S1 2=D 3=S2 4=G2 5=D 6=G1 (li-ion protection pair). TF8205 (C52287136) is a pin-compatible alternate."
 			(at 0 0 0)
 			(effects
 				(font
@@ -1088,7 +1088,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C52287136"
+		(property "LCSC" "C3015230"
 			(at 0 0 0)
 			(effects
 				(font
@@ -1097,7 +1097,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "C3015230"
+		(property "ki_keywords" "C3015230 8205A dual NMOS battery protection"
 			(at 0 0 0)
 			(effects
 				(font
@@ -1398,7 +1398,7 @@
 			(pin unspecified line
 				(at -10.16 0 0)
 				(length 2.54)
-				(name "S"
+				(name "S1"
 					(effects
 						(font
 							(size 1 1)
@@ -1416,7 +1416,7 @@
 			(pin unspecified line
 				(at -5.08 7.62 270)
 				(length 2.54)
-				(name "G"
+				(name "G1"
 					(effects
 						(font
 							(size 1 1)
@@ -1470,7 +1470,7 @@
 			(pin unspecified line
 				(at 5.08 7.62 270)
 				(length 2.54)
-				(name "G"
+				(name "G2"
 					(effects
 						(font
 							(size 1 1)
@@ -1488,7 +1488,7 @@
 			(pin unspecified line
 				(at 10.16 0 180)
 				(length 2.54)
-				(name "S"
+				(name "S2"
 					(effects
 						(font
 							(size 1 1)
