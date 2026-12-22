@@ -1,0 +1,232 @@
+(footprint "SC-70-5_L2.1-W1.3-P0.65-LS2.1-TL"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "SC-70-5 / SOT-353 (TI DCK0005A), body 2.0x1.25x1.1max mm, pitch 0.65 mm. Lands per TI TPS61169 datasheet SNVSA40B p22 Example Board Layout: 5x 0.95x0.4 mm (R0.05), row centres 2.2 mm apart. Pin 1 top-left. JLC/EasyEDA model.")
+	(tags "SC-70-5 SOT-353 DCK TPS61169 C71045")
+	(property "Reference" "REF**"
+		(at 0 -2.0 0)
+		(layer "F.SilkS")
+		(uuid "69d2a047-24ab-493c-b3a0-7992e43a5830")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "SC-70-5_L2.1-W1.3-P0.65-LS2.1-TL"
+		(at 0 2.0 0)
+		(layer "F.Fab")
+		(uuid "691d642d-4a56-40a2-bfb3-10df7371aeb9")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c099d5b4-f8db-47e3-8a8e-5a7a080888fb")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "8867b1e8-5b9c-4c9e-8b31-ce880c530f02")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -0.3 -1.1)
+		(end 0.3 -1.1)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "21c699ff-3a88-4caf-a640-b13cd212ff54")
+	)
+	(fp_line
+		(start -0.3 1.1)
+		(end 0.3 1.1)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "ce6d82aa-3f0f-4525-8431-68376ab001d7")
+	)
+	(fp_line
+		(start -1.575 -1.15)
+		(end -0.9 -1.15)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "43541689-ce20-42f9-9788-39ec28b95e7d")
+	)
+	(fp_line
+		(start -0.325 -1.0)
+		(end 0.625 -1.0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "f102f82a-9b99-4e7b-9eb3-b203569ed37f")
+	)
+	(fp_line
+		(start 0.625 -1.0)
+		(end 0.625 1.0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "4f2e749d-d0d5-4394-9000-4b14cd3a8c46")
+	)
+	(fp_line
+		(start 0.625 1.0)
+		(end -0.625 1.0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "0faaf7f8-b087-46d7-97b5-59d9a2cd42bf")
+	)
+	(fp_line
+		(start -0.625 1.0)
+		(end -0.625 -0.7)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "2bfcb747-dc6f-465a-ab53-30a47660f52e")
+	)
+	(fp_line
+		(start -0.625 -0.7)
+		(end -0.325 -1.0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "b5244c20-7c2e-44cf-a33f-541a62d8a7a6")
+	)
+	(fp_line
+		(start -1.85 -1.35)
+		(end 1.85 -1.35)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "1a0c0a19-fe93-4ece-a297-d1d249a0d992")
+	)
+	(fp_line
+		(start 1.85 -1.35)
+		(end 1.85 1.35)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "a6a0752a-1ecb-4a8c-8f64-bfabc5bc74f2")
+	)
+	(fp_line
+		(start 1.85 1.35)
+		(end -1.85 1.35)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "c3ed8faf-141a-40bb-afbb-f4c1b549076a")
+	)
+	(fp_line
+		(start -1.85 1.35)
+		(end -1.85 -1.35)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "db709d0d-03ba-426c-a6e3-4b71c6a30ea2")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 90)
+		(layer "F.Fab")
+		(uuid "c1bb9158-b2cd-43e4-b0fc-1bab3e956f90")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.075)
+			)
+		)
+	)
+	(pad "1" smd roundrect
+		(at -1.1 -0.65)
+		(size 0.95 0.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.125)
+		(uuid "160ec31d-16f5-4ff0-a7f0-3fac5cddbcb3")
+	)
+	(pad "2" smd roundrect
+		(at -1.1 0)
+		(size 0.95 0.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.125)
+		(uuid "03b75299-7797-46ef-9c36-fd95859ce7ab")
+	)
+	(pad "3" smd roundrect
+		(at -1.1 0.65)
+		(size 0.95 0.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.125)
+		(uuid "3b12ef0c-2253-4bd3-90d8-6e46745c3d65")
+	)
+	(pad "4" smd roundrect
+		(at 1.1 0.65)
+		(size 0.95 0.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.125)
+		(uuid "234e5739-8bd9-48d3-97f6-335b922f1f68")
+	)
+	(pad "5" smd roundrect
+		(at 1.1 -0.65)
+		(size 0.95 0.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.125)
+		(uuid "53d34547-4def-4ee3-9df2-0b771302408e")
+	)
+	(embedded_fonts no)
+	(model "${KSL_ROOT}/LED_Driver_KSL/LED_Driver_KSL.3dshapes/SC-70-5_L2.1-W1.3-P0.65-LS2.1-TL.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
